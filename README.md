@@ -4,7 +4,7 @@ apiVersion: infra.dev/v1
 kind: Engineer
 metadata:
   name: Jaden Hums
-  org: Nutanix (@nutanix-cloud-native)
+  org: Nutanix
   role: Member of Technical Staff
 spec:
   focus:
