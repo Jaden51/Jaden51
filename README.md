@@ -1,50 +1,31 @@
-<h1>
-  👋 Hello there!
-  <br/>
-  <a href="https://www.linkedin.com/in/jaden-hums">
-    <img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/>  
-  </a>
-</h1>
+### Jaden Hums
 
-I’m Jaden Hums, a Computer Science student at the University of British Columbia with experience in software development, cloud infrastructure, and automation pipelines. 
+```yaml
+# $ kubectl get engineer jaden -n vancouver-bc -o yaml
+apiVersion: infra.dev/v1
+kind: Engineer
+metadata:
+  name: Jaden Hums
+  org: Nutanix (@nutanix-cloud-native)
+  role: Member of Technical Staff
+spec:
+  focus:
+    - Kubernetes & AI workload infrastructure
+    - Systems programming, container runtimes, & cloud-native tooling
+  stack: [Go, Rust, Kubernetes, Linux, TypeScript]
+  previous: [SAP, Vidyard, Procurify, UBC Esports]
+```
 
-## 👨‍💻 What I'm up to
+<!-- #### Selected Work -->
 
-Currently, I'm in school working as the Software Development Director for UBC Esports, leading a team to create a cool app for UBC's gaming lounge :space_invader:. 
+<!-- | Project | Stack | Overview |
+| :--- | :--- | :--- |
+| [**nkp-ai-applications-catalog**](https://github.com/nutanix-cloud-native/nkp-ai-applications-catalog) | `K8s` `AI` | Contributor & reviewer on Nutanix's cloud-native AI catalog (`KubeRay`, `Dynamo`) |
+| [**rocker**](https://github.com/Jaden51/rocker) | `Rust` | Containerization engine built from scratch *(swap in core Linux internals)* |
+| [**infrawatch**](https://github.com/Jaden51/infrawatch) | `...` | *(replace with a concise one-line technical summary)* |
+| [**echo-base**](https://github.com/ubcesports/echo-base) · [**lounge-hub**](https://github.com/ubcesports/lounge-hub) | `Go` `TS` | Backend & web platform powering UBC Esports' gaming lounge | -->
 
-<a href="https://github.com/ubcesports/lounge-hub">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ubcesports&repo=lounge-hub&theme=github_dark" />
-</a>
-<a href="https://github.com/ubcesports/echo-base">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ubcesports&repo=echo-base&theme=github_dark" />
-</a>
-
-## 🖥️ What I've done
-- Software Engineer Intern @ [SAP](https://www.sap.com/)
-- Software Engineer Intern @ [Vidyard](https://www.vidyard.com/)
-- Software Engineer Intern @ [Procurify](https://www.procurify.com/)
-
-## 🔧 Technologies & Tools
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Code-Groovy-informational?style=flat&logo=apachegroovy&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Jenkins-informational?style=flat&logo=jenkins&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-React-informational?style=flat&logo=react&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Django-informational?style=flat&logo=django&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Node.js-informational?style=flat&logo=nodedotjs&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-Express.js-informational?style=flat&logo=express&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-GHA-informational?style=flat&logo=githubactions&logoColor=white&color=1a43c9)
-![](https://img.shields.io/badge/Tools-AWS-informational?style=flat&logo=amazonwebservices&logoColor=white&color=1a43c9)
-
-## 📈 Stats
-<a href="https://github.com/Jaden51">
-  <img align="center" height=200 src="https://github-readme-stats-fast.vercel.app/api?username=Jaden51&show_icons=true&theme=github_dark&line_height=20" />
-</a>
-<a href="https://github.com/Jaden51">
-  <img align="center" height=200 src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jaden51&theme=github_dark&layout=compact&hide=css,html" alt="Jaden's GitHub Stats" />
-</a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/jaden-hums"><img src="https://img.shields.io/badge/LinkedIn-in%2Fjaden--hums-161b22?style=flat-square&labelColor=21262d" alt="LinkedIn" /></a>
+  <a href="https://github.com/Jaden51/dotfiles"><img src="https://img.shields.io/badge/Setup-dotfiles%20%2F%20nvim-161b22?style=flat-square&labelColor=21262d" alt="Dotfiles" /></a>
+</p>
