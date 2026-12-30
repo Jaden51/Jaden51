@@ -1,5 +1,3 @@
-### Jaden Hums
-
 ```yaml
 # $ kubectl get engineer jaden -n vancouver-bc -o yaml
 apiVersion: infra.dev/v1
